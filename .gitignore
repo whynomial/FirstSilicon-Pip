@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+test/results.xml
+test/*.fst
+test/sim_build/
+test/gate_level_netlist.v
+runs/
+tt/
+src/config_merged.json
+src/user_config.json
+.DS_Store

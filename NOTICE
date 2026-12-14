@@ -1,0 +1,9 @@
+Pip · First Silicon
+Copyright 2026 Whynomial
+
+Pip uses the TinyTapeout/ttsky-verilog-template starter files.
+https://github.com/TinyTapeout/ttsky-verilog-template
+The template license is included in LICENSE. The simulation harness names the Pip top module.
+The publishing job for the optional layout viewer has been removed from the GDS workflow.
+The Makefile uses the make working directory for test source paths.
+Whynomial supplied the logic, project metadata, tests and lesson.
